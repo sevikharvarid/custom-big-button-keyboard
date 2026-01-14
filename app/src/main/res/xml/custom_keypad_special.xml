@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:horizontalGap="0dp"
+    android:verticalGap="5dp"
+    android:keyHeight="60dp"
+    android:keyWidth="20%p">
+
+    <!-- Baris pertama -->
+    <Row>
+        <Key android:keyLabel="[" android:codes="91" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="]" android:codes="93"/>
+        <Key android:keyLabel="{" android:codes="123"/>
+        <Key android:keyLabel="}" android:codes="125"/>
+        <Key android:keyLabel="|" android:codes="124" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris kedua -->
+    <Row>
+        <Key android:keyLabel="\" android:codes="92" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="~" android:codes="126"/>
+        <Key android:keyLabel="`" android:codes="96"/>
+        <Key android:keyLabel="^" android:codes="94"/>
+        <Key android:keyLabel="&lt;" android:codes="60" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris ketiga -->
+    <Row>
+        <Key android:keyLabel="&gt;" android:codes="62" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="€" android:codes="8364"/>
+        <Key android:keyLabel="£" android:codes="163"/>
+        <Key android:keyLabel="¥" android:codes="165"/>
+        <Key android:keyLabel="§" android:codes="167" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris keempat -->
+    <Row>
+        <Key android:keyLabel="©" android:codes="169" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="®" android:codes="174"/>
+        <Key android:keyLabel="™" android:codes="8482"/>
+        <Key android:keyLabel="°" android:codes="176"/>
+        <Key android:keyLabel="±" android:codes="177" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris kelima -->
+    <Row>
+        <Key android:keyLabel="×" android:codes="215" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="÷" android:codes="247"/>
+        <Key android:keyLabel="½" android:codes="189"/>
+        <Key android:keyLabel="¼" android:codes="188"/>
+        <Key android:keyLabel="¾" android:codes="190" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris keenam -->
+    <Row>
+        <Key android:keyLabel="¿" android:codes="191" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="¡" android:codes="161"/>
+        <Key android:keyLabel="«" android:codes="171"/>
+        <Key android:keyLabel="»" android:codes="187"/>
+        <Key android:keyLabel="DEL" android:codes="-4" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris terakhir -->
+    <Row android:keyWidth="20%p">
+        <Key android:keyLabel="123" android:codes="-2" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="ABC" android:codes="-22"/>
+        <Key android:keyLabel=" " android:keyWidth="40%p" android:codes="32" android:isRepeatable="true"/>
+        <Key android:keyLabel="&#x21B5;" android:codes="999" android:keyEdgeFlags="right"/>
+    </Row>
+
+</Keyboard>

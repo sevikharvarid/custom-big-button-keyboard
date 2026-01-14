@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:horizontalGap="0dp"
+    android:verticalGap="5dp"
+    android:keyHeight="60dp"
+    android:keyWidth="20%p">
+
+
+    <!-- Baris pertama -->
+    <Row>
+        <Key android:keyLabel="!" android:codes="33" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel=":" android:codes="58"/>
+        <Key android:keyLabel="(" android:codes="40"/>
+        <Key android:keyLabel=")" android:codes="41"/>
+        <Key android:keyLabel="+" android:codes="43" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris kedua -->
+    <Row>
+        <Key android:keyLabel="@" android:codes="64" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel=";" android:codes="59"/>
+        <Key android:keyLabel="'" android:codes="39"/>
+        <Key android:keyLabel="-" android:codes="45"/>
+        <Key android:keyLabel="=" android:codes="61" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris ketiga -->
+    <Row>
+        <Key android:keyLabel="$" android:codes="36" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="1" android:codes="49"/>
+        <Key android:keyLabel="2" android:codes="50"/>
+        <Key android:keyLabel="3" android:codes="51"/>
+        <Key android:keyLabel='"' android:codes="34" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris keempat -->
+    <Row>
+        <Key android:keyLabel="%" android:codes="37" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="4" android:codes="52"/>
+        <Key android:keyLabel="5" android:codes="53"/>
+        <Key android:keyLabel="6" android:codes="54"/>
+        <Key android:keyLabel=',' android:codes="44" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris kelima -->
+    <Row>
+        <Key android:keyLabel="&amp;" android:codes="38" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="7" android:codes="55"/>
+        <Key android:keyLabel="8" android:codes="56"/>
+        <Key android:keyLabel="9" android:codes="57"/>
+        <Key android:keyLabel="." android:codes="46" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris keenam -->
+    <Row>
+        <Key android:keyLabel="/" android:codes="47" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="*" android:codes="42"/>
+        <Key android:keyLabel="0" android:codes="48"/>
+        <Key android:keyLabel="#" android:codes="35"/>
+        <Key android:keyLabel="DEL" android:codes="-4" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- Baris terakhir -->
+    <Row android:keyWidth="20%p">
+        <Key android:keyLabel="ABC" android:codes="-22" android:keyEdgeFlags="left"/>
+        <Key android:keyLabel="#+=" android:codes="-23"/>
+        <Key android:keyLabel=" " android:keyWidth="40%p" android:codes="32" android:isRepeatable="true"/>
+<!--        <Key android:keyLabel="&#x2328;" android:codes="-3"/> &lt;!&ndash; Simbol Keyboard (SET) &ndash;&gt;-->
+        <Key android:keyLabel="&#x21B5;" android:codes="999" android:keyEdgeFlags="right"/>
+    </Row>
+
+</Keyboard>
